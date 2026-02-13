@@ -111,4 +111,4 @@ All sections exist inside a single `CustomScrollView`.
 Clone the repository:
 
 ```bash
-git clone https://github.com/Obadofin/Chipper-UI-Transfer-App-.git
+git clone https://github.com/Obadofin/Chipper-UI-Transfer-App.git
